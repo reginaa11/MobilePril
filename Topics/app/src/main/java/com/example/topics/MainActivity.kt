@@ -32,7 +32,9 @@ class MainActivity : ComponentActivity() {
         setContent {
             TopicsTheme {
                 Surface(
-                    modifier = Modifier.fillMaxSize(),
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .statusBarsPadding(),
                     color = MaterialTheme.colorScheme.background
                 ) {
                     TopicGrid()
