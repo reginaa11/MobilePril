@@ -24,4 +24,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "ActivityLifecycle"
 include(":app")
- 
